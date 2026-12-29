@@ -4,7 +4,8 @@ An AI-powered assistant built for a business manager using the **Google Gemini A
 
 ## Project Links
 * **Trained Model Artifact (`.joblib`):** [Paste your Google Drive / Hugging Face public link here]
-* **Dataset:** Superstore Sales Dataset (`data/Superstore.csv`, 9,994 rows, 2011–2014)
+* * **Dataset:** [Superstore Sales](https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales) by Ishan Shrivastava on Kaggle (`data/Superstore.csv`, 9,994 rows, 2011–2014; License: ODbL / DbCL).
+
 
 ---
 
